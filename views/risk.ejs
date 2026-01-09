@@ -1,0 +1,10 @@
+<h3>Risk Summary</h3>
+<p>HIGH: <%= riskSummary.HIGH %></p>
+<p>MEDIUM: <%= riskSummary.MEDIUM %></p>
+<p>LOW: <%= riskSummary.LOW %></p>
+
+<ul>
+  <% exposures.forEach(e => { %>
+    <li><b><%= e.type %></b> - <%= e.value %> (<%= e.risk %>)</li>
+  <% }) %>
+</ul>

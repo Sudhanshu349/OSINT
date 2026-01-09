@@ -1,0 +1,15 @@
+<form action="/scan" method="POST">
+    <input name="target" placeholder="Enter username" required />
+    <button type="submit">Run Scan</button>
+  </form>
+  
+  <ul>
+    <% scans.forEach(scan => { %>
+      <li>
+        <%= scan.target %> |
+        <a href="/scan/<%= scan._id %>">Risk</a> |
+        <a href="/graph/<%= scan._id %>">Graph</a>
+      </li>
+    <% }) %>
+  </ul>
+  
